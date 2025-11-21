@@ -5,8 +5,6 @@
 ---
 
 ## 1. 프로젝트 개요
-- [프로젝트 소개](Project-Overview)
-- [Kotlin Multiplatform 소개](KMP-Introduction)
 - [아키텍처 개요](Architecture-Overview)
 - [기술 스택](Tech-Stack)
 
@@ -33,7 +31,6 @@
 - [Shared 모듈 개요](Shared-Overview)
 - [Domain 레이어](Shared-Domain)
 - [Data 레이어 (Repository / DataSource)](Shared-Data)
-- [Core / Utility 모듈](Shared-Core)
 - [expect/actual 패턴 가이드](Expect-Actual-Guide)
 - [플랫폼 의존 코드 추상화 전략](Platform-Abstraction-Strategy)
 
@@ -41,33 +38,28 @@
 
 ## 5. 플랫폼별 클라이언트
 - [Android 앱 구조](Android-App-Structure)
-- [Android UI & Navigation](Android-UI-Navigation)
 - [iOS 앱 구조](iOS-App-Structure)
-- [iOS UI & Navigation](iOS-UI-Navigation)
 - [플랫폼별 공통 코드 사용 패턴](Platform-Usage-Patterns)
 
 ---
 
 ## 6. 네트워크 & 데이터
-- [API 설계 & 엔드포인트 규칙](API-Design)
-- [네트워크 레이어(Ktor 등) 구조](Network-Layer)
+- [네트워크 레이어 구조](Network-Layer)
 - [응답 모델 & 직렬화](Serialization-and-Models)
 - [에러 처리 전략](Error-Handling)
-- [로컬 캐싱 & 저장소 설계](Local-Storage-and-Cache)
 
 ---
 
 ## 7. 상태 관리 & 비즈니스 로직
-- [상태 관리 전략(예: MVI / MVVM)](State-Management)
-- [공통 ViewModel / Presenter 구조](Shared-ViewModel-Pattern)
-- [플로우(Flow / Coroutine) 사용 규칙](Flow-Coroutine-Rules)
+- [상태 관리 전략](State-Management)
+- [공통 ViewModel 구조](Shared-ViewModel-Pattern)
 - [UI - 도메인 - 데이터 간 의존 방향](Layer-Interaction)
 
 ---
 
 ## 8. 테스트 전략
 - [테스트 개요](Testing-Overview)
-- [공통 모듈 테스트(KMP Test)](Shared-Module-Testing)
+- [공통 모듈 테스트](Shared-Module-Testing)
 - [Android 테스트 전략](Android-Testing)
 - [iOS 테스트 전략](iOS-Testing)
 - [테스트 커버리지 & 기준](Test-Coverage-Policy)
@@ -84,10 +76,9 @@
 ---
 
 ## 10. 빌드 & 배포
-- [빌드 스크립트 구조(Gradle)](Build-Scripts)
+- [빌드 스크립트 구조](Build-Scripts)
 - [KMP 타깃 빌드 설정](KMP-Target-Build-Config)
 - [CI 파이프라인 개요](CI-Pipeline)
-- [테스트 & 린트 자동화](CI-Quality-Gates)
 - [릴리스 / 배포 프로세스](Release-Process)
 - [버전 관리 정책](Versioning-Policy)
 
@@ -101,14 +92,8 @@
 
 ---
 
-## 12. FAQ & 트러블슈팅
-- [자주 묻는 질문(FAQ)](FAQ)
-- [빌드/런타임 이슈 해결 가이드](Troubleshooting)
-- [플랫폼별 대표 이슈 모음](Platform-Issues)
+## 12. AN 트러블슈팅
 
 ---
 
-## 13. 부록
-- [용어집(Glossary)](Glossary)
-- [레퍼런스 & 참고 링크](References)
-- [변경 로그(Changelog)](Changelog)
+### 13. IOS 트러블슈팅
