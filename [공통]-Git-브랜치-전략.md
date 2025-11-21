@@ -58,9 +58,9 @@
 - 생성 기준: **develop 브랜치에서 분기**
 - 기능(또는 작업) 단위로 분리하여 개발한다.
 - 개발이 완료되면 **develop로 PR**을 생성한다.
-- develop 병합 후 알파 환경에서 테스트를 진행한다.
+- develop 병합 후 알파 환경에서 테스트를 진행한다.  
 
-### 예시 네이밍
+**예시 네이밍**
 - `feat/#1-login-flow`
 - `feat/#2-update-profile`
 - `feat/#3-push-notification`
@@ -75,7 +75,7 @@
   - `hotfix` → `main` (즉시 배포)
   - `hotfix` → `develop` 또는 `release` (환경 동기화)
 
-### 예시
+**예시 네이밍**
 - `hotfix/1.0.1-crash-fix`
 
 ---
